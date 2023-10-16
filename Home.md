@@ -9,11 +9,8 @@ The Contact Us page provides a way for users to get in touch with the FDZ progra
 You can contact us through the following channels:
 
 - **Email**: support@fdzprogram.com
-- **Phone**: +1 (123) 456-7890
-- **Mailing Address**:
-  FDZ Program
-  123 Main Street
-  City, State, ZIP
+- **Phone**: +966512345678
+
 
 ## Support Hours
 
@@ -36,7 +33,7 @@ If you encounter any technical issues, bugs, or errors while using the FDZ progr
 To report an issue, you can:
 
 1. Send an email to support@fdzprogram.com with a detailed description of the problem.
-2. Call our support hotline at +1 (123) 456-7890 and provide the necessary details to our support representative.
+2. Call our support hotline at +966512345678 and provide the necessary details to our support representative.
 3. Submit a support ticket through our online support portal at [fdzprogram.com/support](https://www.fdzprogram.com/support).
 
 ## We're Here to Help!
