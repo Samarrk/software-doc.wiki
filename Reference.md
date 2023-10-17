@@ -8,7 +8,7 @@ The API documentation provides detailed information about the FDZ program's appl
 
 - **Getting Started Guide**: Step-by-step instructions on how to get started with the FDZ program API, including authentication and making API requests.
 
-The API documentation can be accessed at [fdzprogram.com/api/docs](https://www.fdzprogram.com/api/docs).
+The API documentation can be accessed at 
 
 ## User Manual
 
@@ -24,7 +24,7 @@ The User Manual contains comprehensive instructions and guidelines on how to use
 
 - **Settings and Preferences**: Details on how to customize the program's settings, including location, dietary preferences, notification preferences, and more.
 
-The User Manual can be accessed at [fdzprogram.com/user-manual](https://www.fdzprogram.com/user-manual).
+The User Manual can be accessed at 
 
 ## Troubleshooting Guide
 
@@ -36,20 +36,11 @@ The Troubleshooting Guide provides solutions to common issues that users may enc
 
 - **Performance and Stability**: Tips to address performance-related issues, slow loading times, and program stability problems.
 
-The Troubleshooting Guide can be accessed at [fdzprogram.com/troubleshooting](https://www.fdzprogram.com/troubleshooting).
+The Troubleshooting Guide can be accessed at 
 
 ## Glossary
 
 The Glossary provides definitions and explanations of commonly used terms and concepts within the FDZ program. It serves as a reference for users to better understand program-specific terminology.
 
-The Glossary can be accessed at [fdzprogram.com/glossary](https://www.fdzprogram.com/glossary).
-
-## Version History
-
-The Version History document provides a chronological list of past releases of the FDZ program, including release dates, version numbers, and brief summaries of new features, enhancements, and bug fixes.
-
-The Version History can be accessed at [fdzprogram.com/version-history](https://www.fdzprogram.com/version-history).
-
-If you have any further questions or need additional assistance, please refer to the contact information provided in the [Contact Us](contact-us.md) page.
 
 Thank you for using the FDZ program!
